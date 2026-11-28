@@ -1,0 +1,5 @@
+# Never commit credentials or private keys
+.env
+*.pem
+.aws/
+__pycache__/
