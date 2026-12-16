@@ -77,7 +77,7 @@ Object: `hello.txt`
 
 ## Repository contents
 - `lambda_function.py` — Lambda handler
-- `policies/lambda-sns-publish-policy.json` — least-privilege SNS publish policy template
+- `lambda-sns-publish-policy.json` — least-privilege SNS publish policy template
 - `README.md` — setup, architecture, and testing instructions
 - `screenshots/` — optional screenshots of your own completed deployment
 
